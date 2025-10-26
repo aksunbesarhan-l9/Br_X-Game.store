@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Br_X🎮</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+
+  <div id="progress-bar"></div>
+
+
+  <header id="header">
+    <div class="logo">Br_X</div>
+    <nav id="nav">
+      <a href="#games">Игры</a>
+      <a href="#stats">Статистика</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Контакт</a>
+    </nav>
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#games">Игры</a>
+    <a href="#stats">Статистика</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Контакт</a>
+  </div>
+
+
+  <section class="hero">
+    <div class="hero-bg" id="hero-bg">
+      <img src="./1500635711_lib_1_story.jpg" alt="" style="width: 100%; ">
+    </div>
+    <div class="hero-content">
+      <h1>Лучшая игровая платформа</h1>
+      <div class="typewriter" id="typewriter"></div>
+      <div class="hero-buttons">
+        <button class="btn btn-primary"> <a href="#game" style="text-decoration: none;color:#171a21;">Магазин</a></button>
+        <button class="btn btn-secondary" id="open-modal">Узнать больше</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="carousel-section reveal">
+    <h2>Рекомендуемые игры</h2>
+    <div class="carousel-container">
+      <div class="carousel-track" id="carousel-track">
+        <div class="carousel-slide">
+          <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/02/assassins-creed-shadows_key-art.jpg" alt="Cyberpunk 2077">
+          <div class="carousel-info">
+            <h3>Assassin's Creed Shadows</h3>
+            <p>Откройте для себя будущее Night City</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="https://image.api.playstation.com/vulcan/ap/rnd/202505/2017/123e95a93b8ee68c13f1b2a814e194d586577c03d594647d.jpg" alt="Red Dead Redemption 2">
+          <div class="carousel-info">
+            <h3>Pre-Purchase The Outer Worlds 2</h3>
+            <p>Эпическое приключение на Pre-Purchase </p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/9d691701d881f2d5cd2275b5b3cbebca3c82046a7ba2a77b.jpg" alt="GTA V">
+          <div class="carousel-info">
+            <h3>Hogwarts Legacy</h3>
+            <p>Исследуйте огромный открытый мир Hogwarts</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+    </div>
+  </section>
+  <section class="tabs-section reveal">
+    <h2>Категории игры</h2>
+    <div class="tabs-header">
+      <button class="tab-btn active" data-tab="new">Новинки</button>
+      <button class="tab-btn" data-tab="popular">Популярные</button>
+      <button class="tab-btn" data-tab="sales">Скидки</button>
+    </div>
+    <div class="tab-content active" id="new">
+      <p style="text-align: center; font-size: 18px;">Свежие релизы этого месяца - новейшие игры от лучших разработчиков</p>
+    </div>
+    <div class="tab-content" id="popular">
+      <p style="text-align: center; font-size: 18px;">Самые играемые игры - топ по количеству игроков онлайн</p>
+    </div>
+    <div class="tab-content" id="sales">
+      <p style="text-align: center; font-size: 18px;">Скидки до 90% - лучшие предложения недели</p>
+    </div>
+  </section>
+
+       <h2  style="text-align: center; font-size: 40px;margin-top: 40px;" id="game">Бесплатные игры</h2>
+  <section class="games-grid" id="games">
+    <div class="game-card reveal-left tilt-card">
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg" alt="Dota 2">
+      <div class="game-info">
+        <h3>Dota 2</h3>
+        <p>MOBA - Многопользовательская онлайн-арена</p>
+        <div class="game-price">
+          <span style="color: #5cb85c; font-size: 14px;">Бесплатно</span>
+          <button class="btn btn-primary">Установить</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-card reveal-right tilt-card">
+      <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2139460/cf37f2e82f8df606bb1317b82f59bb256ad70d1e/header.jpg?t=1758765828" alt="TF2">
+      <div class="game-info">
+        <h3>Once Human</h3>
+        <p>Выживания с элементами MMO и постапокалипсиса</p>
+        <div class="game-price">
+          <span style="color: #5cb85c; font-size: 14px;">Бесплатно</span>
+          <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Установить</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-card reveal-right tilt-card">
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg" alt="TF2" style="object-position: right center;">
+      <div class="game-info">
+        <h3>Team Fortress 2</h3>
+        <p>Шутер - Командный FPS</p>
+        <div class="game-price">
+          <span style="color: #5cb85c; font-size: 14px;">Бесплатно</span>
+          <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Установить</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-card reveal-right tilt-card">
+      <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?t=1749053861" alt="TF2">
+      <div class="game-info">
+        <h3>Counter-Strike 2</h3>
+        <p>командный шутер от первого лица FPS</p>
+        <div class="game-price">
+          <span style="color: #5cb85c; font-size: 14px;">Бесплатно</span>
+          <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Установить</button>
+          </a>
+        </div>
+      </div>
+    </div>
+    <a href="#game" style="text-decoration: none;margin-right: 100%; color: rgb(255, 255, 255);">Еще...</a>
+
+
+  </section>
+  <h2  style="text-align: center; font-size: 40px;margin-top: 40px;">Платные игры</h2>
+  <section class="games-grid" id="games">
+
+    <div class="game-card reveal-right tilt-card">
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="GTA V">
+      <div class="game-info">
+        <h3>GTA V</h3>
+        <p>Открытый мир - Экшен</p>
+        <div class="game-price">
+          <span style="color: var(--accent);">2499₸</span>
+          <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Купить</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="game-card reveal-left tilt-card">
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg" alt="Cyberpunk">
+      <div class="game-info">
+        <h3>Cyberpunk 2077</h3>
+        <p>RPG - Ролевая игра</p>
+        <div class="game-price">
+          <span style="color: var(--accent);">3499₸</span>
+           <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Купить</button>
+           </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-card reveal tilt-card">
+      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="RDR2">
+      <div class="game-info">
+        <h3>Red Dead Redemption 2</h3>
+        <p>Открытый мир - Вестерн</p>
+        <div class="game-price">
+          <span style="color: var(--accent); text-decoration: line-through;">4499₸</span><br>
+          <span style="color: var(--accent); color: #098b00;">-70% <br>1350₸</span>
+           <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Купить</button>
+           </a>
+        </div>
+      </div>
+    </div>
+    <div class="game-card reveal tilt-card">
+      <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448280/header.jpg?t=1710217876" alt="RDR2" style="object-position: left center;">
+      <div class="game-info">
+        <h3>Job Simulator</h3>
+        <p>Все работы выполняют роботы</p>
+        <div class="game-price">
+          <span style="color: var(--accent);">5200₸</span>
+           <a href="#contact" style="text-decoration: none;">
+          <button class="btn btn-primary">Купить</button>
+           </a>
+        </div>
+      </div>
+    </div>
+
+
+        <a href="#game" style="text-decoration: none;margin-right: 100%; color: rgb(255, 255, 255);">Еще...</a>
+  </section>
+
+
+  <section class="stats-section reveal" id="stats">
+    <h2>Наша статистика</h2>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="18354">0</div>
+        <div class="stat-label">Игр в каталоге</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="230467">0</div>
+        <div class="stat-label">Игроков онлайн</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="98">0</div>
+        <div class="stat-label">Рейтинг сервиса</div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="faq-section reveal" id="faq">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Как купить игру?</span>
+      </div>
+      <div class="faq-answer">
+        Выберите игру, нажмите "Купить", войдите в аккаунт и следуйте инструкциям по оплате. После покупки игра автоматически добавится в вашу библиотеку.
+      </div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Можно ли вернуть деньги?</span>
+      </div>
+      <div class="faq-answer">
+        Да, вы можете запросить возврат в течение 14 дней с момента покупки, если время игры не превышает 2 часов.
+      </div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Как установить игру?</span>
+      </div>
+      <div class="faq-answer">
+        После покупки откройте клиент Br_X, перейдите в игры, выберите игру и нажмите "Установить". Игра загрузится автоматически.
+      </div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">
+        <span>Есть ли скидки на игры?</span>
+      </div>
+      <div class="faq-answer">
+        Да! Регулярно проводятся сезонные распродажи, еженедельные скидки и специальные акции. Следите за разделом "Скидки".
+      </div>
+    </div>
+  </section>
+
+
+  <section class="contact-section reveal" id="contact">
+    <h2>Войти</h2>
+    <form id="contact-form">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Ваше имя" required>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Email" required>
+      </div>
+      <div class="form-group">
+        <textarea id="message" rows="5" placeholder="Сообщение" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить</button>
+    </form>
+  </section>
+
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="modal-close" id="modal-close">&times;</span>
+      <h2>О платформе Br_X</h2>
+      <p style="line-height: 1.8; color: var(--light);">
+        Br_X - это цифровая платформа для распространения компьютерных игр и программного обеспечения, 
+        разработанная компанией Valve. Здесь вы найдете тысячи игр всех жанров, от инди до AAA-проектов.
+      </p>
+      <p style="line-height: 1.8; color: var(--light); margin-top: 15px;">
+        Наслаждайтесь регулярными скидками, облачными сохранениями, достижениями и огромным сообществом геймеров!
+      </p>
+      <button class="btn btn-primary" style="margin-top: 20px;" id="modal-close-btn">Понятно</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Br_X Gaming Store. Все права защищены.</p>
+    <p style="margin-top: 10px; font-size: 14px; opacity: 0.7;"> Все торговые марки являются собственностью соответствующих владельцев в США и других странах.</p>
+  </footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
